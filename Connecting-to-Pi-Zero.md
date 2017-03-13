@@ -2,6 +2,8 @@ The following sections are partly based on this [Circuit Basics tutorial](http:/
 
 The simplest way to connect to the Raspberry Pi Zero is to create an "Ethernet" connection over USB using the USB port on the Pi Zero. This allows you to connect to the Pi Zero in "headless" mode without using additional adapters or peripherals.
 
+Note that this is only necessary if you wish to modify the code on the Raspberry Pi.
+
 ##Setting Up Your Computer
 Connecting to the Pi using ethernet over USB requires the use of a Secure Shell (SSH) client and Apple's Bonjour print service. If you are using an Apple or Linux computer, your computer comes with Terminal which you can use to connect to the Pi using SSH. If you are using a Windows computer, you will need to download an SSH client like [PuTTY](http://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html) in order to use SSH (from the link, download either the MSI installer or the putty.exe binary file). 
 
