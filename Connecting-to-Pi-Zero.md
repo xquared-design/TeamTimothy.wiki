@@ -35,3 +35,11 @@ This is because your Pi Zero is not connected to the internet. The following ste
 With the Pi Zero still plugged in, open the "Network Connections" window. The Raspberry Pi will show up as a separate Ethernet connection with the name "Ethernet #" and labelled something similar to "USB Ethernet/RNDIS Gadget". Choose the internet connection on your computer which you want to share (for example the Wi-Fi connection), right-click it, and click "Properties". In the window that shows up, open the "Sharing" tab and check the box that says "Allow other network users to connect through this computer’s Internet connection”. Click the drop-down menu below that and find the network connection that corresponds to the Pi. Select it and then click "OK". 
 
 The "Network Connections" window will now show your computer's internet connection as being "Shared". Reboot your Pi with `sudo reboot` and close PuTTY. Reopen PuTTY and connect to the Pi again, and after logging in enter `ifconfig`. You should see a "usb0" connection showing TX and RX packets being sent and received, showing that your Pi now has shared internet access from your computer! If you wish to test the connection further, enter `sudo ping www.google.com` to see packets being received. Press `Ctrl + C` to stop the ping output (alternatively, enter `sudo ping -c 10 www.google.com` to only ping 10 times).
+
+## Transferring Files to the Raspberry Pi
+
+### Windows
+After downloading and installing [WinSCP](https://winscp.net/eng/download.php) (making sure to use the "Commander" interface), login using the SCP file protocol, `raspberrypi.local` as the host name, `pi` as the user name and `0calories` as the password. Click "yes" to the warning and then transfer your files from your computer by selecting them in the left window and clicking "upload" in the menu bar.
+
+## Disconnecting 
+In Terminal or in PuTTY, type `sudo shutdown -h now` to shutdown the Raspberry Pi.
